@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090d12">
+    <meta name="description" content="Play NEXUS Drive, a lightweight browser driving game.">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <title>NEXUS Drive — browser game</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="NEXUS Drive home">
+          <span class="brand-mark" aria-hidden="true">N</span>
+          <span>NEXUS<span class="brand-light"> / DRIVE</span></span>
+        </a>
+        <span class="build-tag"><span class="live-dot"></span> BROWSER EDITION</span>
+      </header>
+
+      <section class="experience" aria-labelledby="page-title">
+        <div class="intro">
+          <p class="eyebrow">01 — NIGHT RUN</p>
+          <h1 id="page-title">Own the<span> open road.</span></h1>
+          <p class="description">A quick, no-download driving challenge. Find your line, dodge the traffic, and keep the charge alive.</p>
+          <div class="instructions">
+            <div class="instruction-row">
+              <span class="key-group" aria-hidden="true"><kbd>←</kbd><kbd>→</kbd></span>
+              <span>Steer</span>
+            </div>
+            <div class="instruction-row">
+              <span class="key-group" aria-hidden="true"><kbd>↑</kbd><kbd>↓</kbd></span>
+              <span>Accelerate / brake</span>
+            </div>
+            <div class="instruction-row">
+              <span class="key-group" aria-hidden="true"><kbd>SPACE</kbd></span>
+              <span>Pause</span>
+            </div>
+          </div>
+          <p class="note">Or use the on-screen controls on touch devices.</p>
+        </div>
+
+        <div class="game-column">
+          <div class="game-frame">
+            <div class="game-topline">
+              <span><span class="live-dot"></span> LIVE SESSION</span>
+              <button class="pause-button" id="pause-button" type="button" aria-label="Pause game" disabled>Ⅱ</button>
+            </div>
+            <div class="stage">
+              <canvas id="game" aria-label="Top-down driving game. Avoid traffic and collect charge."></canvas>
+              <div class="hud" aria-live="polite">
+                <div class="hud-item">
+                  <span class="hud-label">DISTANCE</span>
+                  <strong id="distance">0000<span> m</span></strong>
+                </div>
+                <div class="hud-item hud-right">
+                  <span class="hud-label">CHARGE</span>
+                  <strong><span id="charge">100</span><span>%</span></strong>
+                  <div class="charge-track"><span id="charge-bar"></span></div>
+                </div>
+              </div>
+              <div class="overlay" id="overlay">
+                <div class="overlay-card">
+                  <p class="eyebrow" id="overlay-eyebrow">YOUR DRIVE STARTS HERE</p>
+                  <h2 id="overlay-title">Ready when<br>you are.</h2>
+                  <p id="overlay-copy">Dodge traffic. Pick up charge. See how far you can go.</p>
+                  <button class="primary-button" id="start-button" type="button">Start driving <span aria-hidden="true">↗</span></button>
+                </div>
+              </div>
+            </div>
+            <div class="touch-controls" aria-label="Touch driving controls">
+              <button type="button" data-control="left" aria-label="Steer left">←</button>
+              <button type="button" data-control="brake" aria-label="Brake">−</button>
+              <button type="button" data-control="accelerate" aria-label="Accelerate">+</button>
+              <button type="button" data-control="right" aria-label="Steer right">→</button>
+            </div>
+            <div class="game-footer">
+              <span>ENDLESS HIGHWAY</span>
+              <span>NO DOWNLOAD REQUIRED</span>
+            </div>
+          </div>
+          <p class="disclaimer">An original browser mini-game inspired by the NEXUS vehicle-authoring project. Not the CARLA simulator.</p>
+        </div>
+      </section>
+      <footer class="site-footer">
+        <span>NEXUS DRIVE <span class="footer-muted">· WEB PLAYABLE</span></span>
+        <span>BUILT FOR THE OPEN ROAD</span>
+      </footer>
+    </main>
+    <script src="game.js"></script>
+  </body>
+</html>

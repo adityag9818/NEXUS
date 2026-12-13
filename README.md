@@ -114,3 +114,24 @@ to the work directory or select it with `CARLA_MODEL3_BLEND` when exporting.
 
 Paired content revision (`ue58-dev-carla`): `8b34717330184ff70c4ff7893676f0dfb5f389d4`.
 Use this CARLA code revision with that content revision or a descendant.
+
+## Play in a web browser
+
+This repository also includes a lightweight, standalone driving mini-game in
+`web/`. It runs in a modern browser without CARLA, Unreal Engine, a build step,
+or third-party game libraries. From the repository root, start a local static
+server:
+
+```sh
+python3 -m http.server 8000 --directory web
+```
+
+Open <http://localhost:8000>. Use the arrow keys or WASD to steer and control
+speed, and Space to pause. Touch controls are available on small screens. This
+is a 2D browser mini-game, not a web port of the CARLA simulator or the Tesla
+vehicle asset.
+
+To publish it, set **Settings → Pages → Build and deployment → Source** to
+**GitHub Actions**, then run the **Publish browser game** workflow from the
+Actions tab. Future changes under `web/` deploy automatically on pushes to
+`main`. The Pages URL is <https://adityag9818.github.io/NEXUS/>.
