@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#090d12">
+  <meta name="description" content="NEXUS Drive — 3D browser driving game">
+  <title>NEXUS Drive — 3D Edition</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="./"><span class="brand-mark">N</span><span>NEXUS<span class="brand-light"> / DRIVE 3D</span></span></a>
+      <span class="build-tag"><span class="live-dot"></span> 3D BROWSER EDITION</span>
+    </header>
+    <section class="experience">
+      <div class="intro">
+        <p class="eyebrow">01 — NIGHT RUN / THREE.JS</p>
+        <h1>Own the<span> open road.</span></h1>
+        <p class="description">A real-time 3D driving challenge. Steer through traffic, collect energy and see how far you can drive.</p>
+        <div class="instructions">
+          <div class="instruction-row"><span class="key-group"><kbd>←</kbd><kbd>→</kbd></span><span>Steer</span></div>
+          <div class="instruction-row"><span class="key-group"><kbd>↑</kbd><kbd>↓</kbd></span><span>Accelerate / brake</span></div>
+          <div class="instruction-row"><span class="key-group"><kbd>SPACE</kbd></span><span>Pause</span></div>
+        </div>
+        <p class="note">Touch controls are available on phones.</p>
+      </div>
+      <div class="game-column">
+        <div class="game-frame">
+          <div class="game-topline">
+            <span><span class="live-dot"></span> LIVE 3D SESSION</span>
+            <button class="pause-button" id="pause-button" type="button" aria-label="Pause game" disabled>Ⅱ</button>
+          </div>
+          <div class="stage" id="stage">
+            <canvas id="game" aria-label="NEXUS 3D driving game"></canvas>
+            <div class="hud" aria-live="polite">
+              <div class="hud-item"><span class="hud-label">DISTANCE</span><strong id="distance">0000<span> m</span></strong></div>
+              <div class="hud-item hud-right"><span class="hud-label">CHARGE</span><strong><span id="charge">100</span><span>%</span></strong><div class="charge-track"><span id="charge-bar"></span></div></div>
+            </div>
+            <div class="overlay" id="overlay">
+              <div class="overlay-card">
+                <p class="eyebrow" id="overlay-eyebrow">YOUR 3D DRIVE STARTS HERE</p>
+                <h2 id="overlay-title">Ready when<br>you are.</h2>
+                <p id="overlay-copy">Dodge traffic. Collect energy. Own the road.</p>
+                <button class="primary-button" id="start-button" type="button">Start driving <span>↗</span></button>
+              </div>
+            </div>
+          </div>
+          <div class="touch-controls" aria-label="Touch driving controls">
+            <button type="button" data-control="left" aria-label="Steer left">←</button>
+            <button type="button" data-control="brake" aria-label="Brake">−</button>
+            <button type="button" data-control="accelerate" aria-label="Accelerate">+</button>
+            <button type="button" data-control="right" aria-label="Steer right">→</button>
+          </div>
+          <div class="game-footer"><span>3D ENDLESS HIGHWAY</span><span>NO DOWNLOAD REQUIRED</span></div>
+        </div>
+        <p class="disclaimer">Three-dimensional browser game. Internet connection is required to load Three.js from its CDN.</p>
+      </div>
+    </section>
+    <footer class="site-footer"><span>NEXUS DRIVE <span class="footer-muted">· 3D WEB PLAYABLE</span></span><span>BUILT FOR THE OPEN ROAD</span></footer>
+  </main>
+  <script type="module" src="game3d.js"></script>
+</body>
+</html>
